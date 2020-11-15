@@ -13,4 +13,6 @@ Trägt dich selbst auf den übergebenen Slot ein.
 * Ein Slot mit der übergebenen Slotnummer muss existieren
 * Der Slot muss leer sein
 
+***
+
 Siehe auch [[Andere slotten]]
