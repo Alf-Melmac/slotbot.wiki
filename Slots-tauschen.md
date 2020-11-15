@@ -5,7 +5,7 @@
 > _https://trello.com/c/Ho1aAhHq/116-swap-benutzername-erm%C3%B6glichen_
 
 ### Aktion
-Sendet der Person, die auf dem übergebenen Slot eingetragen ist eine Tauschanfrage. Diese kann durch reagieren auf die DM angenommen oder abgelehnt werden
+Sendet der Person, die auf dem übergebenen Slot eingetragen ist eine Tauschanfrage. Diese kann durch reagieren auf die DM angenommen oder abgelehnt werden.
 
 ### Einschränkungen
 * Nicht in DMs verwendbar
