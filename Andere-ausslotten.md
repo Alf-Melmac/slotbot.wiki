@@ -15,4 +15,4 @@ Entfernt die erwähnte Person aus dem Event
 
 ***
 
-Siehe auch [[Slotten]]
+Siehe auch [[Ausslotten]]
