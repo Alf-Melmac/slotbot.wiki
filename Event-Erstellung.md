@@ -1,4 +1,3 @@
-# Event Erstellung
 > Creator, Moderator, Administrator
 
 ### Befehl
