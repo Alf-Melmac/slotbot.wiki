@@ -10,5 +10,5 @@ Fügt dem aktuellen Kanal ein bereits vorhandenes Event hinzu. Dies ist dann der
 
 ### Einschränkungen
 * Nicht in DMs verwendbar
-* Erwartet als ersten Parameter eine Id eines Events, dass bereits (ohne Kanalzuordnung) existiert
+* Erwartet als ersten Parameter eine Id eines Events, dass bereits existiert
 * Im aktuellen Kanal darf kein Event existieren
