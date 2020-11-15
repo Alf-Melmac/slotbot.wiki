@@ -10,4 +10,4 @@ Aktualisiert die Eventdetails und Teilnahmeplatzaufzählung des in diesem Kanal 
 
 ### Einschränkungen
 * Nicht in DMs verwendbar
-* Es muss im aktuellen Kanal ein Event existieren
+* Im aktuellen Kanal muss bereits ein Event existieren. Siehe [[Event Erstellung]]
