@@ -10,7 +10,7 @@ Entfernt die erwähnte Person aus dem Event
 ### Einschränkungen
 * Nicht in DMs verwendbar
 * Im aktuellen Kanal muss bereits ein Event existieren. Siehe [[Event Erstellung]]
-* Der zweite Parameter muss eine User Mention sein
+* Der erste Parameter muss eine User Mention sein
 * Die erwähnte Person muss im Event eingetragen sein
 
 ***
