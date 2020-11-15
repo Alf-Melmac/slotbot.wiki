@@ -11,5 +11,5 @@ Sendet der Person, die auf dem übergebenen Slot eingetragen ist eine Tauschanfr
 * Nicht in DMs verwendbar
 * Im aktuellen Kanal muss bereits ein Event existieren. Siehe [[Event Erstellung]]
 * Ein Slot mit der übergebenen Slotnummer muss existieren
-* Der Slot muss besetzt sein
+* Der Slot muss besetzt sein > _https://trello.com/c/tHUCwxi4/277-swap-leerer-slot-slottet-automatisch_
 * Es darf noch keine ausstehende Tauschanfrage existieren
