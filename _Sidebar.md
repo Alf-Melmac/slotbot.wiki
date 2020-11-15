@@ -16,3 +16,6 @@
 * [[Hilfe]]
 ### Administration
 * [[Admin]]
+
+## Setup
+* [[Installations-Anleitung]]
