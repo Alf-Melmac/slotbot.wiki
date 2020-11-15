@@ -14,4 +14,6 @@ Trägt die erwähnte Person auf den übergebenen Slot ein.
 * Der Slot muss leer sein
 * Der zweite Parameter muss eine User Mention sein
 
+***
+
 Siehe auch [[Slotten]]
