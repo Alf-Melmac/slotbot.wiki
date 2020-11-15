@@ -7,7 +7,7 @@
 * !forceUnslot {Slotnummer}
 
 ### Aktion
-Entfernt die erwähnte Person oder leert den übergebenen Slot des aktuellen Events
+Entfernt die erwähnte Person oder leert den übergebenen Slot des aktuellen Events.
 
 ### Einschränkungen
 * Nicht in DMs verwendbar
