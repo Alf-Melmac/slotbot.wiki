@@ -11,4 +11,4 @@ Erstellt im aktuellen Kanal ein neues Event.
 
 ### Einschränkungen
 * Nicht in DMs verwendbar
-* Erwartet an zweiter Stelle einen gültigen JSON String
+* Erwartet als ersten Parameter einen gültigen JSON String
