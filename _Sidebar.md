@@ -1,4 +1,5 @@
 ## Befehle
+[[Allgemeine Verwendung]]
 ### Event
 * [[Event Erstellung]]
 * [[Event dem Kanal hinzufügen]]
@@ -10,10 +11,13 @@
 * [[Slot entfernen]]
 * [[Slot blockieren]]
 * [[Slotten]]
-* [[Entslotten]]
+* [[Andere slotten]]
+* [[Ausslotten]]
+* [[Andere ausslotten]]
 * [[Slots tauschen]]
 ### Allgemein
 * [[Hilfe]]
+* [[Hilfe zu einem Befehl]]
 * [[Admin]]
 
 ## Setup
