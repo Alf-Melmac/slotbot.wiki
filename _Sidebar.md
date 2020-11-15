@@ -12,9 +12,8 @@
 * [[Slotten]]
 * [[Entslotten]]
 * [[Slots tauschen]]
-### Hilfe
+### Allgemein
 * [[Hilfe]]
-### Administration
 * [[Admin]]
 
 ## Setup
