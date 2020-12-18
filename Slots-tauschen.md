@@ -2,10 +2,11 @@
 
 ### Befehl
 * !swap {Slotnummer}
-> _https://trello.com/c/Ho1aAhHq/116-swap-benutzername-erm%C3%B6glichen_
+* !swap {@TauschPerson}
 
 ### Aktion
-Sendet der Person, die auf dem übergebenen Slot eingetragen ist eine Tauschanfrage. Diese kann durch reagieren auf die DM angenommen oder abgelehnt werden.
+Sendet der übergebenen oder auf dem Slot eingetragenen Person eine Tauschanfrage. Diese kann durch reagieren auf die DM angenommen oder abgelehnt werden.
+Falls bereits eine Tauschanfrage in entgegen gesetzter Richtung existiert wird diese automatisch angenommen.
 
 ### Einschränkungen
 * Nicht in DMs verwendbar
