@@ -6,6 +6,7 @@
 
 ### Aktion
 Gibt im aktuellen Kanal die Eventdetails und die Teilnahmeplatzaufzählung aus.
+Die Eventdetails erhalten im Titel den Link zum Event auf der Website und bieten bekannte Modpacks durch klicken auf diese zum Download an.
 
 ### Einschränkungen
 * Nicht in DMs verwendbar
