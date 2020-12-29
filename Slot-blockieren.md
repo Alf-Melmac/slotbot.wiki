@@ -12,4 +12,4 @@ Eine Blockierung kann durch [[Andere ausslotten]] wieder entfernt werden.
 * Nicht in DMs verwendbar
 * Im aktuellen Kanal muss bereits ein Event existieren. Siehe [[Event Erstellung]]
 * Ein Slot mit der übergebenen Slotnummer muss existieren
-* Der zu blockierende Slot muss leer sein. Falls dies noch nicht der Fall ist, muss vorher der Befehl [[Andere auslotten]] verwendet werden
+* Der zu blockierende Slot muss leer sein. Falls dies noch nicht der Fall ist, muss vorher der Befehl [[Andere ausslotten]] verwendet werden
