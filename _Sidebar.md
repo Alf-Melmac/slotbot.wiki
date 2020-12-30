@@ -22,3 +22,8 @@
 
 ## Setup
 * [[Installations-Anleitung]]
+
+##Cheat Sheets
+* [[Befehle für Mitspieler]]
+* [[Befehle für Creator]]
+* [[Befehle für Administrator]]
